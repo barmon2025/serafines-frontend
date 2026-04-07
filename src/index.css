@@ -1,0 +1,81 @@
+.App {
+  text-align: center;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #7e22ce); /* Gradiente moderno */
+  min-height: 100vh;
+  color: #ffffff;
+  transition: background 0.5s ease;
+}
+
+.App-logo {
+  height: 35vmin; /* Tamaño ligeramente reducido para mejor proporción */
+  pointer-events: none;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3)); /* Sombra suave */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.App-logo:hover {
+  transform: scale(1.1); /* Efecto de zoom al pasar el mouse */
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-pulse 2s ease-in-out infinite; /* Animación más dinámica */
+  }
+}
+
+.App-header {
+  background: transparent; /* Fondo transparente para usar el gradiente del .App */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(12px + 1.5vmin); /* Tipografía más equilibrada */
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sombra sutil en el texto */
+  padding: 2rem;
+}
+
+.App-link {
+  color: #a5b4fc; /* Color más suave y moderno */
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.1); /* Fondo semi-transparente */
+  backdrop-filter: blur(5px); /* Efecto vidrio esmerilado */
+}
+
+.App-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px); /* Elevación ligera */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes App-logo-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05); /* Pulso sutil */
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 768px) {
+  .App-logo {
+    height: 30vmin; /* Tamaño ajustado para móviles */
+  }
+
+  .App-header {
+    font-size: calc(10px + 2vmin);
+    padding: 1rem;
+  }
+}
